@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selamat Kelulusan Sidang - Kak Ayin</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="background-container"></div>
+    <div class="overlay"></div>
+
+    <!-- Halaman Pembuka: Amplop -->
+    <div id="envelope-screen">
+        <div class="envelope-wrapper" id="envelope">
+            <div class="envelope-back"></div>
+            <div class="letter">
+                <div class="letter-content">
+                    <p class="letter-title">SELAMAT KAA WOWOWOWOW</p>
+                </div>
+            </div>
+            <div class="envelope-front">
+                <p class="front-text">Untuk Kak Ayin</p>
+            </div>
+            <div class="envelope-flap"></div>
+            <p class="click-hint">Ketuk untuk membuka</p>
+        </div>
+    </div>
+
+    <!-- Tombol Musik -->
+    <button id="music-btn" class="music-btn hidden">
+        <span class="music-icon">🎵</span>
+    </button>
+    <audio id="bg-music" loop preload="auto">
+        <!-- Placeholder audio URL -->
+        <source src="Heaven and Back (Instrumental).mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Konten Utama Website -->
+    <div id="main-content" class="hidden">
+        <!-- Navigation -->
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#opening">Congrats</a></li>
+                <li><a href="#perjalanan">Kaka Krenn</a></li>
+                <li><a href="#galeri">Random</a></li>
+                <li><a href="#closing">Closing</a></li>
+            </ul>
+        </nav>
+
+        <!-- Halaman 1: Opening -->
+        <section id="opening" class="section-container">
+            <div class="hero-composition">
+                <div class="text-content">
+                    <p class="subheadline animate-fade-in-up delay-1">5 Mei 2026</p>
+                    <h1 class="headline animate-fade-in-up delay-2">Selamat atas<br>Kelulusan Sidang</h1>
+                    <div class="divider animate-fade-in-up delay-4"></div>
+                    <p class="personal-message animate-fade-in-up delay-5">
+                        "Selamat buat Kak Ayin atas pencapaian yang luar biasa sekali ini. Ciee bentar lagi dapet gelar,
+                        Carin Mutiara, S.Ars trus jadi alumninya unri, KRENN BETULL (tapi jangan lupa kerjain revisinya
+                        yee) tar sama
+                        aja boong kalo ga dikerjain"
+                    </p>
+                    <div class="action-btn-wrapper animate-fade-in-up delay-6">
+                        <a href="#perjalanan" class="btn-lanjut">Scroll terus kak <span class="arrow">↓</span></a>
+                    </div>
+                </div>
+
+                <div class="photo-content animate-slide-in-right">
+                    <div class="portrait-wrapper">
+                        <!-- Placeholder Foto -->
+                        <img src="IMG_2388.PNG" alt="Kak Ayin Portrait" class="portrait-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Halaman 2: Perjalanan -->
+        <section id="perjalanan" class="section-container">
+            <div class="journey-composition">
+                <div class="journey-photo scroll-animate fade-in-left">
+                    <div class="portrait-wrapper small-wrapper">
+                        <!-- Placeholder Foto 2 -->
+                        <img src="IMG_2586.PNG" alt="Perjalanan Kak Ayin" class="portrait-img hover-zoom"
+                            style="object-position: center 25%;">
+                    </div>
+                </div>
+                <div class="journey-text scroll-animate fade-in-right">
+                    <h3 class="section-title">yin ayin</h3>
+                    <p class="journey-desc">
+                        "Setiap proses yang dijalani, setiap malam yang dilewati, dan setiap usaha yang diberikan telah
+                        menjadi bagian dari perjalanan yang membentuk pencapaian hari ini. anjaii
+                        keren ga kak kata"nya, btw ini ss-an punya kaka (acit pinjem yhh hehe)"
+                    </p>
+                    <div class="action-btn-wrapper">
+                        <a href="#galeri" class="btn-lanjut">Scroll lagiii <span class="arrow">↓</span></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Halaman 3: Gallery Memories -->
+        <section id="galeri" class="section-container">
+            <div class="gallery-wrapper scroll-animate fade-in-up">
+                <h3 class="section-title center">Random</h3>
+                <div class="gallery-grid">
+                    <!-- Gallery Item 1 -->
+                    <div class="gallery-card" onclick="openLightbox('Screenshot_2026-04-05_at_02.34.32.PNG')">
+                        <div class="card-img-wrapper">
+                            <img src="Screenshot_2026-04-05_at_02.34.32.PNG" alt="Memory 1" class="gallery-img"
+                                style="object-position: right;">
+                        </div>
+                        <p class="caption">Ini pas kaka pertama kita dc-an yg kaka liatin acit main ml</p>
+                    </div>
+                    <!-- Gallery Item 2 -->
+                    <div class="gallery-card" onclick="openLightbox('IMG_2587.PNG')">
+                        <div class="card-img-wrapper">
+                            <img src="IMG_2587.PNG" alt="Memory 2" class="gallery-img">
+                        </div>
+                        <p class="caption">Ini pas proses kak membuat maket kaka yg bentuknya spinner itu</p>
+                    </div>
+                    <!-- Gallery Item 3 -->
+                    <div class="gallery-card" onclick="openLightbox('IMG_2589.jpg')">
+                        <div class="card-img-wrapper">
+                            <img src="IMG_2589.jpg" alt="Memory 3" class="gallery-img">
+                        </div>
+                        <p class="caption">ayinholic</p>
+                    </div>
+                </div>
+                <div class="action-btn-wrapper center mt-2">
+                    <a href="#closing" class="btn-lanjut">Terakhir <span class="arrow">↓</span></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Halaman 4: Closing -->
+        <section id="closing" class="section-container closing-section">
+            <div class="closing-content scroll-animate fade-in-up">
+                <p class="closing-text">
+                    "Semoga pencapaian yang udh kaka dapetin hari ini sejalan dengan mimpi dan keinginan kaka,
+                    truss semoga hal ini membawa kebahagiaan buat kaka sendiri, orang tua kaka, saudara kaka,
+                    temen" kaka pokoknya semuanya yg kaka anggep keluarga. Kaka semangat truss yaww, perjalanan
+                    kaka masih panjang abis ini, truss semoga dalam prosesnya kaka selalu didatengin hal-hal baik
+                    sama dikelilingin orang" yg baik jugaa. Nah acit udh liat kaka lulus, sekarang tinggal kaka yg
+                    liat aku lulus nanti (itupun kalau kita masih bersama together, yhh semoga seperti ituu), sekali
+                    lagi selamat yaw kak acit terharu bgt menn"
+                </p>
+                <div class="divider small"></div>
+                <p class="closing-wish">Lafyuu, Kak Ayin.</p>
+
+                <div class="action-btn-wrapper mt-3">
+                    <a href="#opening" class="btn-kembali">Balik ke Awal <span class="arrow">↑</span></a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox-modal">
+        <span class="close-lightbox" onclick="closeLightbox()">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
